@@ -1,0 +1,469 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="123go.provider.source" tvg-name="United Teleports - 123GO! - Provider Source" group-title="United Teleports",United Teleports - 123GO! - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/123GO/master.m3u8
+#EXTINF:-1 tvg-id="123go.broadpeak.output" tvg-name="United Teleports - 123GO! - Broadpeak Output" group-title="United Teleports",United Teleports - 123GO! - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562adf5d1ac6a510c893/Viamedia/123GO/master.m3u8
+#EXTINF:-1 tvg-id="123go.billable.url" tvg-name="United Teleports - 123GO! - Billable URL" group-title="United Teleports",United Teleports - 123GO! - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562adf5d1ac6a510c893/Viamedia/123GO/master.m3u8
+#EXTINF:-1 tvg-id="4k.travel.tv.provider.source" tvg-name="United Teleports - 4K Travel TV - Provider Source" group-title="United Teleports",United Teleports - 4K Travel TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/4KTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="4k.travel.tv.broadpeak.output" tvg-name="United Teleports - 4K Travel TV - Broadpeak Output" group-title="United Teleports",United Teleports - 4K Travel TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ae999382528c1e670/Viamedia/4KTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="4k.travel.tv.billable.url" tvg-name="United Teleports - 4K Travel TV - Billable URL" group-title="United Teleports",United Teleports - 4K Travel TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ae999382528c1e670/Viamedia/4KTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="5.minute.crafts.provider.source" tvg-name="United Teleports - 5 Minute Crafts - Provider Source" group-title="United Teleports",United Teleports - 5 Minute Crafts - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/5MinuteCrafts/master.m3u8
+#EXTINF:-1 tvg-id="5.minute.crafts.broadpeak.output" tvg-name="United Teleports - 5 Minute Crafts - Broadpeak Output" group-title="United Teleports",United Teleports - 5 Minute Crafts - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a9027c6c5f21eba86/Viamedia/5MinuteCrafts/master.m3u8
+#EXTINF:-1 tvg-id="5.minute.crafts.billable.url" tvg-name="United Teleports - 5 Minute Crafts - Billable URL" group-title="United Teleports",United Teleports - 5 Minute Crafts - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a9027c6c5f21eba86/Viamedia/5MinuteCrafts/master.m3u8
+#EXTINF:-1 tvg-id="ace.tv.provider.source" tvg-name="United Teleports - ACE TV - Provider Source" group-title="United Teleports",United Teleports - ACE TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/ACETV/master.m3u8
+#EXTINF:-1 tvg-id="ace.tv.broadpeak.output" tvg-name="United Teleports - ACE TV - Broadpeak Output" group-title="United Teleports",United Teleports - ACE TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562abf65927852a374ff/Viamedia/ACETV/master.m3u8
+#EXTINF:-1 tvg-id="ace.tv.billable.url" tvg-name="United Teleports - ACE TV - Billable URL" group-title="United Teleports",United Teleports - ACE TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562abf65927852a374ff/Viamedia/ACETV/master.m3u8
+#EXTINF:-1 tvg-id="acl.cornhole.tv.provider.source" tvg-name="United Teleports - ACL Cornhole TV - Provider Source" group-title="United Teleports",United Teleports - ACL Cornhole TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/ACLCornholeTV/master.m3u8
+#EXTINF:-1 tvg-id="acl.cornhole.tv.broadpeak.output" tvg-name="United Teleports - ACL Cornhole TV - Broadpeak Output" group-title="United Teleports",United Teleports - ACL Cornhole TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a6410f06cd145b848/Viamedia/ACLCornholeTV/master.m3u8
+#EXTINF:-1 tvg-id="acl.cornhole.tv.billable.url" tvg-name="United Teleports - ACL Cornhole TV - Billable URL" group-title="United Teleports",United Teleports - ACL Cornhole TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a6410f06cd145b848/Viamedia/ACLCornholeTV/master.m3u8
+#EXTINF:-1 tvg-id="al.ritmo.del.jaripeo.provider.source" tvg-name="United Teleports - Al Ritmo del Jaripeo - Provider Source" group-title="United Teleports",United Teleports - Al Ritmo del Jaripeo - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/AlRitmodelJaripeo/master.m3u8
+#EXTINF:-1 tvg-id="al.ritmo.del.jaripeo.broadpeak.output" tvg-name="United Teleports - Al Ritmo del Jaripeo - Broadpeak Output" group-title="United Teleports",United Teleports - Al Ritmo del Jaripeo - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a5205c7b9a57fe425/Viamedia/AlRitmodelJaripeo/master.m3u8
+#EXTINF:-1 tvg-id="al.ritmo.del.jaripeo.billable.url" tvg-name="United Teleports - Al Ritmo del Jaripeo - Billable URL" group-title="United Teleports",United Teleports - Al Ritmo del Jaripeo - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a5205c7b9a57fe425/Viamedia/AlRitmodelJaripeo/master.m3u8
+#EXTINF:-1 tvg-id="american.stories.network.provider.source" tvg-name="United Teleports - American Stories Network - Provider Source" group-title="United Teleports",United Teleports - American Stories Network - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/AmericanStoriesNetwork/master.m3u8
+#EXTINF:-1 tvg-id="american.stories.network.broadpeak.output" tvg-name="United Teleports - American Stories Network - Broadpeak Output" group-title="United Teleports",United Teleports - American Stories Network - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a1dd2b43b5812144b/Viamedia/AmericanStoriesNetwork/master.m3u8
+#EXTINF:-1 tvg-id="american.stories.network.billable.url" tvg-name="United Teleports - American Stories Network - Billable URL" group-title="United Teleports",United Teleports - American Stories Network - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a1dd2b43b5812144b/Viamedia/AmericanStoriesNetwork/master.m3u8
+#EXTINF:-1 tvg-id="awe.plus.provider.source" tvg-name="United Teleports - AWE Plus - Provider Source" group-title="United Teleports",United Teleports - AWE Plus - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/AWEPlus/master.m3u8
+#EXTINF:-1 tvg-id="awe.plus.broadpeak.output" tvg-name="United Teleports - AWE Plus - Broadpeak Output" group-title="United Teleports",United Teleports - AWE Plus - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562acaa3be9cffaf9293/Viamedia/AWEPlus/master.m3u8
+#EXTINF:-1 tvg-id="awe.plus.billable.url" tvg-name="United Teleports - AWE Plus - Billable URL" group-title="United Teleports",United Teleports - AWE Plus - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562acaa3be9cffaf9293/Viamedia/AWEPlus/master.m3u8
+#EXTINF:-1 tvg-id="billard.tv.provider.source" tvg-name="United Teleports - Billard TV - Provider Source" group-title="United Teleports",United Teleports - Billard TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BillardTV/master.m3u8
+#EXTINF:-1 tvg-id="billard.tv.broadpeak.output" tvg-name="United Teleports - Billard TV - Broadpeak Output" group-title="United Teleports",United Teleports - Billard TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a55e4da2521995bde/Viamedia/BillardTV/master.m3u8
+#EXTINF:-1 tvg-id="billard.tv.billable.url" tvg-name="United Teleports - Billard TV - Billable URL" group-title="United Teleports",United Teleports - Billard TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a55e4da2521995bde/Viamedia/BillardTV/master.m3u8
+#EXTINF:-1 tvg-id="bowling.tv.provider.source" tvg-name="United Teleports - Bowling TV - Provider Source" group-title="United Teleports",United Teleports - Bowling TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BowlingTV/master.m3u8
+#EXTINF:-1 tvg-id="bowling.tv.broadpeak.output" tvg-name="United Teleports - Bowling TV - Broadpeak Output" group-title="United Teleports",United Teleports - Bowling TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a43b548f9919b5f29/Viamedia/BowlingTV/master.m3u8
+#EXTINF:-1 tvg-id="bowling.tv.billable.url" tvg-name="United Teleports - Bowling TV - Billable URL" group-title="United Teleports",United Teleports - Bowling TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a43b548f9919b5f29/Viamedia/BowlingTV/master.m3u8
+#EXTINF:-1 tvg-id="crimen.zdf.provider.source" tvg-name="United Teleports - Crimen ZDF - Provider Source" group-title="United Teleports",United Teleports - Crimen ZDF - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/CrimenZDF/master.m3u8
+#EXTINF:-1 tvg-id="crimen.zdf.broadpeak.output" tvg-name="United Teleports - Crimen ZDF - Broadpeak Output" group-title="United Teleports",United Teleports - Crimen ZDF - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ae136132761cd3680/Viamedia/CrimenZDF/master.m3u8
+#EXTINF:-1 tvg-id="crimen.zdf.billable.url" tvg-name="United Teleports - Crimen ZDF - Billable URL" group-title="United Teleports",United Teleports - Crimen ZDF - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ae136132761cd3680/Viamedia/CrimenZDF/master.m3u8
+#EXTINF:-1 tvg-id="earth.day.365.provider.source" tvg-name="United Teleports - Earth Day 365 - Provider Source" group-title="United Teleports",United Teleports - Earth Day 365 - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/EarthDay365/master.m3u8
+#EXTINF:-1 tvg-id="earth.day.365.broadpeak.output" tvg-name="United Teleports - Earth Day 365 - Broadpeak Output" group-title="United Teleports",United Teleports - Earth Day 365 - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aabac434f0ac2bbd8/Viamedia/EarthDay365/master.m3u8
+#EXTINF:-1 tvg-id="earth.day.365.billable.url" tvg-name="United Teleports - Earth Day 365 - Billable URL" group-title="United Teleports",United Teleports - Earth Day 365 - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aabac434f0ac2bbd8/Viamedia/EarthDay365/master.m3u8
+#EXTINF:-1 tvg-id="elevation.church.network.provider.source" tvg-name="United Teleports - Elevation Church Network - Provider Source" group-title="United Teleports",United Teleports - Elevation Church Network - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/ElevationChurchNetwork/master.m3u8
+#EXTINF:-1 tvg-id="elevation.church.network.broadpeak.output" tvg-name="United Teleports - Elevation Church Network - Broadpeak Output" group-title="United Teleports",United Teleports - Elevation Church Network - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aec99d933ab6c893b/Viamedia/ElevationChurchNetwork/master.m3u8
+#EXTINF:-1 tvg-id="elevation.church.network.billable.url" tvg-name="United Teleports - Elevation Church Network - Billable URL" group-title="United Teleports",United Teleports - Elevation Church Network - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aec99d933ab6c893b/Viamedia/ElevationChurchNetwork/master.m3u8
+#EXTINF:-1 tvg-id="encore.provider.source" tvg-name="United Teleports - Encore+ - Provider Source" group-title="United Teleports",United Teleports - Encore+ - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/EncorePlus/master.m3u8
+#EXTINF:-1 tvg-id="encore.broadpeak.output" tvg-name="United Teleports - Encore+ - Broadpeak Output" group-title="United Teleports",United Teleports - Encore+ - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a153b22ed6378364e/Viamedia/EncorePlus/master.m3u8
+#EXTINF:-1 tvg-id="encore.billable.url" tvg-name="United Teleports - Encore+ - Billable URL" group-title="United Teleports",United Teleports - Encore+ - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a153b22ed6378364e/Viamedia/EncorePlus/master.m3u8
+#EXTINF:-1 tvg-id="feva.music.provider.source" tvg-name="United Teleports - FEVA Music - Provider Source" group-title="United Teleports",United Teleports - FEVA Music - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/FEVAMusic/master.m3u8
+#EXTINF:-1 tvg-id="feva.music.broadpeak.output" tvg-name="United Teleports - FEVA Music - Broadpeak Output" group-title="United Teleports",United Teleports - FEVA Music - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a293dc44c88ae87a1/Viamedia/FEVAMusic/master.m3u8
+#EXTINF:-1 tvg-id="feva.music.billable.url" tvg-name="United Teleports - FEVA Music - Billable URL" group-title="United Teleports",United Teleports - FEVA Music - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a293dc44c88ae87a1/Viamedia/FEVAMusic/master.m3u8
+#EXTINF:-1 tvg-id="feva.tv.provider.source" tvg-name="United Teleports - FEVA TV - Provider Source" group-title="United Teleports",United Teleports - FEVA TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/FEVATV/master.m3u8
+#EXTINF:-1 tvg-id="feva.tv.broadpeak.output" tvg-name="United Teleports - FEVA TV - Broadpeak Output" group-title="United Teleports",United Teleports - FEVA TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562af71c9f0f86379bb1/Viamedia/FEVATV/master.m3u8
+#EXTINF:-1 tvg-id="feva.tv.billable.url" tvg-name="United Teleports - FEVA TV - Billable URL" group-title="United Teleports",United Teleports - FEVA TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562af71c9f0f86379bb1/Viamedia/FEVATV/master.m3u8
+#EXTINF:-1 tvg-id="ftf.sports.provider.source" tvg-name="United Teleports - FTF Sports - Provider Source" group-title="United Teleports",United Teleports - FTF Sports - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/FTFSports/master.m3u8
+#EXTINF:-1 tvg-id="ftf.sports.broadpeak.output" tvg-name="United Teleports - FTF Sports - Broadpeak Output" group-title="United Teleports",United Teleports - FTF Sports - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ad0cc63ad45f0f875/Viamedia/FTFSports/master.m3u8
+#EXTINF:-1 tvg-id="ftf.sports.billable.url" tvg-name="United Teleports - FTF Sports - Billable URL" group-title="United Teleports",United Teleports - FTF Sports - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ad0cc63ad45f0f875/Viamedia/FTFSports/master.m3u8
+#EXTINF:-1 tvg-id="goal.tv.provider.source" tvg-name="United Teleports - Goal TV - Provider Source" group-title="United Teleports",United Teleports - Goal TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/GoalTV/master.m3u8
+#EXTINF:-1 tvg-id="goal.tv.broadpeak.output" tvg-name="United Teleports - Goal TV - Broadpeak Output" group-title="United Teleports",United Teleports - Goal TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562af0b948712f2e7dfb/Viamedia/GoalTV/master.m3u8
+#EXTINF:-1 tvg-id="goal.tv.billable.url" tvg-name="United Teleports - Goal TV - Billable URL" group-title="United Teleports",United Teleports - Goal TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562af0b948712f2e7dfb/Viamedia/GoalTV/master.m3u8
+#EXTINF:-1 tvg-id="golf.network.provider.source" tvg-name="United Teleports - Golf Network - Provider Source" group-title="United Teleports",United Teleports - Golf Network - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/GolfNetwork/master.m3u8
+#EXTINF:-1 tvg-id="golf.network.broadpeak.output" tvg-name="United Teleports - Golf Network - Broadpeak Output" group-title="United Teleports",United Teleports - Golf Network - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a0064a798998042cb/Viamedia/GolfNetwork/master.m3u8
+#EXTINF:-1 tvg-id="golf.network.billable.url" tvg-name="United Teleports - Golf Network - Billable URL" group-title="United Teleports",United Teleports - Golf Network - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a0064a798998042cb/Viamedia/GolfNetwork/master.m3u8
+#EXTINF:-1 tvg-id="great.american.romcoms.provider.source" tvg-name="United Teleports - Great American RomComs - Provider Source" group-title="United Teleports",United Teleports - Great American RomComs - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/GreatAmericanMedia/master.m3u8
+#EXTINF:-1 tvg-id="great.american.romcoms.broadpeak.output" tvg-name="United Teleports - Great American RomComs - Broadpeak Output" group-title="United Teleports",United Teleports - Great American RomComs - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562af0f673c177c0a165/Viamedia/GreatAmericanMedia/master.m3u8
+#EXTINF:-1 tvg-id="great.american.romcoms.billable.url" tvg-name="United Teleports - Great American RomComs - Billable URL" group-title="United Teleports",United Teleports - Great American RomComs - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562af0f673c177c0a165/Viamedia/GreatAmericanMedia/master.m3u8
+#EXTINF:-1 tvg-id="hd.travel.tv.provider.source" tvg-name="United Teleports - HD TRAVEL TV - Provider Source" group-title="United Teleports",United Teleports - HD TRAVEL TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HDTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="hd.travel.tv.broadpeak.output" tvg-name="United Teleports - HD TRAVEL TV - Broadpeak Output" group-title="United Teleports",United Teleports - HD TRAVEL TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ab5e57287e2a24397/Viamedia/HDTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="hd.travel.tv.billable.url" tvg-name="United Teleports - HD TRAVEL TV - Billable URL" group-title="United Teleports",United Teleports - HD TRAVEL TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ab5e57287e2a24397/Viamedia/HDTRAVEL/master.m3u8
+#EXTINF:-1 tvg-id="heartfelt.tv.provider.source" tvg-name="United Teleports - HEARTFELT TV - Provider Source" group-title="United Teleports",United Teleports - HEARTFELT TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HEARTFELTTV/master.m3u8
+#EXTINF:-1 tvg-id="heartfelt.tv.broadpeak.output" tvg-name="United Teleports - HEARTFELT TV - Broadpeak Output" group-title="United Teleports",United Teleports - HEARTFELT TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ab9c0d9836c29e5e1/Viamedia/HEARTFELTTV/master.m3u8
+#EXTINF:-1 tvg-id="heartfelt.tv.billable.url" tvg-name="United Teleports - HEARTFELT TV - Billable URL" group-title="United Teleports",United Teleports - HEARTFELT TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ab9c0d9836c29e5e1/Viamedia/HEARTFELTTV/master.m3u8
+#EXTINF:-1 tvg-id="homerun.tv.provider.source" tvg-name="United Teleports - Homerun TV - Provider Source" group-title="United Teleports",United Teleports - Homerun TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HomerunTV/master.m3u8
+#EXTINF:-1 tvg-id="homerun.tv.broadpeak.output" tvg-name="United Teleports - Homerun TV - Broadpeak Output" group-title="United Teleports",United Teleports - Homerun TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a65b3627804756bc4/Viamedia/HomerunTV/master.m3u8
+#EXTINF:-1 tvg-id="homerun.tv.billable.url" tvg-name="United Teleports - Homerun TV - Billable URL" group-title="United Teleports",United Teleports - Homerun TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a65b3627804756bc4/Viamedia/HomerunTV/master.m3u8
+#EXTINF:-1 tvg-id="horizon.sports.provider.source" tvg-name="United Teleports - Horizon Sports - Provider Source" group-title="United Teleports",United Teleports - Horizon Sports - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HorizonSports/master.m3u8
+#EXTINF:-1 tvg-id="horizon.sports.broadpeak.output" tvg-name="United Teleports - Horizon Sports - Broadpeak Output" group-title="United Teleports",United Teleports - Horizon Sports - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a1a71c3221d76d96c/Viamedia/HorizonSports/master.m3u8
+#EXTINF:-1 tvg-id="horizon.sports.billable.url" tvg-name="United Teleports - Horizon Sports - Billable URL" group-title="United Teleports",United Teleports - Horizon Sports - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a1a71c3221d76d96c/Viamedia/HorizonSports/master.m3u8
+#EXTINF:-1 tvg-id="imagine.playworld.provider.source" tvg-name="United Teleports - Imagine PlayWorld - Provider Source" group-title="United Teleports",United Teleports - Imagine PlayWorld - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/ImaginePlayWorld/master.m3u8
+#EXTINF:-1 tvg-id="imagine.playworld.broadpeak.output" tvg-name="United Teleports - Imagine PlayWorld - Broadpeak Output" group-title="United Teleports",United Teleports - Imagine PlayWorld - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a2eb978523d355e05/Viamedia/ImaginePlayWorld/master.m3u8
+#EXTINF:-1 tvg-id="imagine.playworld.billable.url" tvg-name="United Teleports - Imagine PlayWorld - Billable URL" group-title="United Teleports",United Teleports - Imagine PlayWorld - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a2eb978523d355e05/Viamedia/ImaginePlayWorld/master.m3u8
+#EXTINF:-1 tvg-id="jewish.life.television.provider.source" tvg-name="United Teleports - Jewish Life Television - Provider Source" group-title="United Teleports",United Teleports - Jewish Life Television - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/JewishLifeTV/master.m3u8
+#EXTINF:-1 tvg-id="jewish.life.television.broadpeak.output" tvg-name="United Teleports - Jewish Life Television - Broadpeak Output" group-title="United Teleports",United Teleports - Jewish Life Television - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a7ff9495244bb6c10/Viamedia/JewishLifeTV/master.m3u8
+#EXTINF:-1 tvg-id="jewish.life.television.billable.url" tvg-name="United Teleports - Jewish Life Television - Billable URL" group-title="United Teleports",United Teleports - Jewish Life Television - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a7ff9495244bb6c10/Viamedia/JewishLifeTV/master.m3u8
+#EXTINF:-1 tvg-id="lacrosse.tv.provider.source" tvg-name="United Teleports - Lacrosse TV - Provider Source" group-title="United Teleports",United Teleports - Lacrosse TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/LacrosseTV/master.m3u8
+#EXTINF:-1 tvg-id="lacrosse.tv.broadpeak.output" tvg-name="United Teleports - Lacrosse TV - Broadpeak Output" group-title="United Teleports",United Teleports - Lacrosse TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a613f3995c1874fa0/Viamedia/LacrosseTV/master.m3u8
+#EXTINF:-1 tvg-id="lacrosse.tv.billable.url" tvg-name="United Teleports - Lacrosse TV - Billable URL" group-title="United Teleports",United Teleports - Lacrosse TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a613f3995c1874fa0/Viamedia/LacrosseTV/master.m3u8
+#EXTINF:-1 tvg-id="loupe.art.provider.source" tvg-name="United Teleports - Loupe Art - Provider Source" group-title="United Teleports",United Teleports - Loupe Art - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/LoupeArt/master.m3u8
+#EXTINF:-1 tvg-id="loupe.art.broadpeak.output" tvg-name="United Teleports - Loupe Art - Broadpeak Output" group-title="United Teleports",United Teleports - Loupe Art - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aac269431a0963558/Viamedia/LoupeArt/master.m3u8
+#EXTINF:-1 tvg-id="loupe.art.billable.url" tvg-name="United Teleports - Loupe Art - Billable URL" group-title="United Teleports",United Teleports - Loupe Art - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aac269431a0963558/Viamedia/LoupeArt/master.m3u8
+#EXTINF:-1 tvg-id="love.2.hate.tv.provider.source" tvg-name="United Teleports - LOVE 2 HATE TV - Provider Source" group-title="United Teleports",United Teleports - LOVE 2 HATE TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/LOVE2HATETV/master.m3u8
+#EXTINF:-1 tvg-id="love.2.hate.tv.broadpeak.output" tvg-name="United Teleports - LOVE 2 HATE TV - Broadpeak Output" group-title="United Teleports",United Teleports - LOVE 2 HATE TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a65b28c399b8eb59e/Viamedia/LOVE2HATETV/master.m3u8
+#EXTINF:-1 tvg-id="love.2.hate.tv.billable.url" tvg-name="United Teleports - LOVE 2 HATE TV - Billable URL" group-title="United Teleports",United Teleports - LOVE 2 HATE TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a65b28c399b8eb59e/Viamedia/LOVE2HATETV/master.m3u8
+#EXTINF:-1 tvg-id="luxury.dreams.tv.provider.source" tvg-name="United Teleports - LUXURY DREAMS TV - Provider Source" group-title="United Teleports",United Teleports - LUXURY DREAMS TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/LUXURYDREAMSTV/master.m3u8
+#EXTINF:-1 tvg-id="luxury.dreams.tv.broadpeak.output" tvg-name="United Teleports - LUXURY DREAMS TV - Broadpeak Output" group-title="United Teleports",United Teleports - LUXURY DREAMS TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a28a75fd9bf4ea180/Viamedia/LUXURYDREAMSTV/master.m3u8
+#EXTINF:-1 tvg-id="luxury.dreams.tv.billable.url" tvg-name="United Teleports - LUXURY DREAMS TV - Billable URL" group-title="United Teleports",United Teleports - LUXURY DREAMS TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a28a75fd9bf4ea180/Viamedia/LUXURYDREAMSTV/master.m3u8
+#EXTINF:-1 tvg-id="motor.racing.provider.source" tvg-name="United Teleports - Motor Racing - Provider Source" group-title="United Teleports",United Teleports - Motor Racing - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/MotorRacing/master.m3u8
+#EXTINF:-1 tvg-id="motor.racing.broadpeak.output" tvg-name="United Teleports - Motor Racing - Broadpeak Output" group-title="United Teleports",United Teleports - Motor Racing - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aaa22e30f2d1ec89a/Viamedia/MotorRacing/master.m3u8
+#EXTINF:-1 tvg-id="motor.racing.billable.url" tvg-name="United Teleports - Motor Racing - Billable URL" group-title="United Teleports",United Teleports - Motor Racing - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aaa22e30f2d1ec89a/Viamedia/MotorRacing/master.m3u8
+#EXTINF:-1 tvg-id="movie.music.by.stingray.provider.source" tvg-name="United Teleports - Movie Music by Stingray - Provider Source" group-title="United Teleports",United Teleports - Movie Music by Stingray - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/MovieMusicbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="movie.music.by.stingray.broadpeak.output" tvg-name="United Teleports - Movie Music by Stingray - Broadpeak Output" group-title="United Teleports",United Teleports - Movie Music by Stingray - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a6052697bba87071c/Viamedia/MovieMusicbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="movie.music.by.stingray.billable.url" tvg-name="United Teleports - Movie Music by Stingray - Billable URL" group-title="United Teleports",United Teleports - Movie Music by Stingray - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a6052697bba87071c/Viamedia/MovieMusicbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="oan.plus.provider.source" tvg-name="United Teleports - OAN Plus - Provider Source" group-title="United Teleports",United Teleports - OAN Plus - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/OANPlus/master.m3u8
+#EXTINF:-1 tvg-id="oan.plus.broadpeak.output" tvg-name="United Teleports - OAN Plus - Broadpeak Output" group-title="United Teleports",United Teleports - OAN Plus - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a581fc924c4b02a0d/Viamedia/OANPlus/master.m3u8
+#EXTINF:-1 tvg-id="oan.plus.billable.url" tvg-name="United Teleports - OAN Plus - Billable URL" group-title="United Teleports",United Teleports - OAN Plus - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a581fc924c4b02a0d/Viamedia/OANPlus/master.m3u8
+#EXTINF:-1 tvg-id="pll.network.provider.source" tvg-name="United Teleports - PLL Network - Provider Source" group-title="United Teleports",United Teleports - PLL Network - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/PLLNetwork/master.m3u8
+#EXTINF:-1 tvg-id="pll.network.broadpeak.output" tvg-name="United Teleports - PLL Network - Broadpeak Output" group-title="United Teleports",United Teleports - PLL Network - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a56093d7e9f533a0c/Viamedia/PLLNetwork/master.m3u8
+#EXTINF:-1 tvg-id="pll.network.billable.url" tvg-name="United Teleports - PLL Network - Billable URL" group-title="United Teleports",United Teleports - PLL Network - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a56093d7e9f533a0c/Viamedia/PLLNetwork/master.m3u8
+#EXTINF:-1 tvg-id="powersports.world.provider.source" tvg-name="United Teleports - Powersports World - Provider Source" group-title="United Teleports",United Teleports - Powersports World - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/PowersportsWorld/master.m3u8
+#EXTINF:-1 tvg-id="powersports.world.broadpeak.output" tvg-name="United Teleports - Powersports World - Broadpeak Output" group-title="United Teleports",United Teleports - Powersports World - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562acaaf37d47fa327d8/Viamedia/PowersportsWorld/master.m3u8
+#EXTINF:-1 tvg-id="powersports.world.billable.url" tvg-name="United Teleports - Powersports World - Billable URL" group-title="United Teleports",United Teleports - Powersports World - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562acaaf37d47fa327d8/Viamedia/PowersportsWorld/master.m3u8
+#EXTINF:-1 tvg-id="pureflix.provider.source" tvg-name="United Teleports - PureFlix - Provider Source" group-title="United Teleports",United Teleports - PureFlix - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/PureFlix/master.m3u8
+#EXTINF:-1 tvg-id="pureflix.broadpeak.output" tvg-name="United Teleports - PureFlix - Broadpeak Output" group-title="United Teleports",United Teleports - PureFlix - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a099d8b1574ff8d39/Viamedia/PureFlix/master.m3u8
+#EXTINF:-1 tvg-id="pureflix.billable.url" tvg-name="United Teleports - PureFlix - Billable URL" group-title="United Teleports",United Teleports - PureFlix - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a099d8b1574ff8d39/Viamedia/PureFlix/master.m3u8
+#EXTINF:-1 tvg-id="pursuitup.provider.source" tvg-name="United Teleports - PursuitUp - Provider Source" group-title="United Teleports",United Teleports - PursuitUp - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/PursuitUp/master.m3u8
+#EXTINF:-1 tvg-id="pursuitup.broadpeak.output" tvg-name="United Teleports - PursuitUp - Broadpeak Output" group-title="United Teleports",United Teleports - PursuitUp - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a1f564ce8f213c5da/Viamedia/PursuitUp/master.m3u8
+#EXTINF:-1 tvg-id="pursuitup.billable.url" tvg-name="United Teleports - PursuitUp - Billable URL" group-title="United Teleports",United Teleports - PursuitUp - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a1f564ce8f213c5da/Viamedia/PursuitUp/master.m3u8
+#EXTINF:-1 tvg-id="qello.concerts.by.stingray.provider.source" tvg-name="United Teleports - Qello Concerts by Stingray - Provider Source" group-title="United Teleports",United Teleports - Qello Concerts by Stingray - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/QelloConcertsbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="qello.concerts.by.stingray.broadpeak.output" tvg-name="United Teleports - Qello Concerts by Stingray - Broadpeak Output" group-title="United Teleports",United Teleports - Qello Concerts by Stingray - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a939e8b776d1129f2/Viamedia/QelloConcertsbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="qello.concerts.by.stingray.billable.url" tvg-name="United Teleports - Qello Concerts by Stingray - Billable URL" group-title="United Teleports",United Teleports - Qello Concerts by Stingray - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a939e8b776d1129f2/Viamedia/QelloConcertsbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="racer.select.provider.source" tvg-name="United Teleports - Racer Select - Provider Source" group-title="United Teleports",United Teleports - Racer Select - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/RACER/master.m3u8
+#EXTINF:-1 tvg-id="racer.select.broadpeak.output" tvg-name="United Teleports - Racer Select - Broadpeak Output" group-title="United Teleports",United Teleports - Racer Select - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a96080526c8301838/Viamedia/RACER/master.m3u8
+#EXTINF:-1 tvg-id="racer.select.billable.url" tvg-name="United Teleports - Racer Select - Billable URL" group-title="United Teleports",United Teleports - Racer Select - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a96080526c8301838/Viamedia/RACER/master.m3u8
+#EXTINF:-1 tvg-id="real.america.s.voice.provider.source" tvg-name="United Teleports - Real America's Voice - Provider Source" group-title="United Teleports",United Teleports - Real America's Voice - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/RealAmericasVoice/master.m3u8
+#EXTINF:-1 tvg-id="real.america.s.voice.broadpeak.output" tvg-name="United Teleports - Real America's Voice - Broadpeak Output" group-title="United Teleports",United Teleports - Real America's Voice - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a9d95ab0cf0c74af0/Viamedia/RealAmericasVoice/master.m3u8
+#EXTINF:-1 tvg-id="real.america.s.voice.billable.url" tvg-name="United Teleports - Real America's Voice - Billable URL" group-title="United Teleports",United Teleports - Real America's Voice - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a9d95ab0cf0c74af0/Viamedia/RealAmericasVoice/master.m3u8
+#EXTINF:-1 tvg-id="slick.slime.sam.provider.source" tvg-name="United Teleports - Slick Slime Sam - Provider Source" group-title="United Teleports",United Teleports - Slick Slime Sam - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/SlickSlimeSam/master.m3u8
+#EXTINF:-1 tvg-id="slick.slime.sam.broadpeak.output" tvg-name="United Teleports - Slick Slime Sam - Broadpeak Output" group-title="United Teleports",United Teleports - Slick Slime Sam - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a9aeae0d96f4508d0/Viamedia/SlickSlimeSam/master.m3u8
+#EXTINF:-1 tvg-id="slick.slime.sam.billable.url" tvg-name="United Teleports - Slick Slime Sam - Billable URL" group-title="United Teleports",United Teleports - Slick Slime Sam - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a9aeae0d96f4508d0/Viamedia/SlickSlimeSam/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cityscapes.provider.source" tvg-name="United Teleports - Stingray Cityscapes - Provider Source" group-title="United Teleports",United Teleports - Stingray Cityscapes - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-Cityscapes/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cityscapes.broadpeak.output" tvg-name="United Teleports - Stingray Cityscapes - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Cityscapes - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a109616df4973e1ee/Viamedia/Stingray-Cityscapes/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cityscapes.billable.url" tvg-name="United Teleports - Stingray Cityscapes - Billable URL" group-title="United Teleports",United Teleports - Stingray Cityscapes - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a109616df4973e1ee/Viamedia/Stingray-Cityscapes/master.m3u8
+#EXTINF:-1 tvg-id="stingray.classica.provider.source" tvg-name="United Teleports - Stingray Classica - Provider Source" group-title="United Teleports",United Teleports - Stingray Classica - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-Classica/master.m3u8
+#EXTINF:-1 tvg-id="stingray.classica.broadpeak.output" tvg-name="United Teleports - Stingray Classica - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Classica - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a6b829b7736dde20d/Viamedia/Stingray-Classica/master.m3u8
+#EXTINF:-1 tvg-id="stingray.classica.billable.url" tvg-name="United Teleports - Stingray Classica - Billable URL" group-title="United Teleports",United Teleports - Stingray Classica - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a6b829b7736dde20d/Viamedia/Stingray-Classica/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cozy.caf.provider.source" tvg-name="United Teleports - Stingray Cozy Café - Provider Source" group-title="United Teleports",United Teleports - Stingray Cozy Café - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-CozyCafe/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cozy.caf.broadpeak.output" tvg-name="United Teleports - Stingray Cozy Café - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Cozy Café - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a62c80ec12eefe67e/Viamedia/Stingray-CozyCafe/master.m3u8
+#EXTINF:-1 tvg-id="stingray.cozy.caf.billable.url" tvg-name="United Teleports - Stingray Cozy Café - Billable URL" group-title="United Teleports",United Teleports - Stingray Cozy Café - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a62c80ec12eefe67e/Viamedia/Stingray-CozyCafe/master.m3u8
+#EXTINF:-1 tvg-id="stingray.djazz.provider.source" tvg-name="United Teleports - Stingray DJAZZ - Provider Source" group-title="United Teleports",United Teleports - Stingray DJAZZ - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-DJAZZ/master.m3u8
+#EXTINF:-1 tvg-id="stingray.djazz.broadpeak.output" tvg-name="United Teleports - Stingray DJAZZ - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray DJAZZ - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a2fbf3562a2cf5308/Viamedia/Stingray-DJAZZ/master.m3u8
+#EXTINF:-1 tvg-id="stingray.djazz.billable.url" tvg-name="United Teleports - Stingray DJAZZ - Billable URL" group-title="United Teleports",United Teleports - Stingray DJAZZ - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a2fbf3562a2cf5308/Viamedia/Stingray-DJAZZ/master.m3u8
+#EXTINF:-1 tvg-id="stingray.free.riding.provider.source" tvg-name="United Teleports - Stingray Free Riding - Provider Source" group-title="United Teleports",United Teleports - Stingray Free Riding - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-FreeRiding/master.m3u8
+#EXTINF:-1 tvg-id="stingray.free.riding.broadpeak.output" tvg-name="United Teleports - Stingray Free Riding - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Free Riding - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a94ae1b7a5fb82a43/Viamedia/Stingray-FreeRiding/master.m3u8
+#EXTINF:-1 tvg-id="stingray.free.riding.billable.url" tvg-name="United Teleports - Stingray Free Riding - Billable URL" group-title="United Teleports",United Teleports - Stingray Free Riding - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a94ae1b7a5fb82a43/Viamedia/Stingray-FreeRiding/master.m3u8
+#EXTINF:-1 tvg-id="stingray.naturescape.provider.source" tvg-name="United Teleports - Stingray Naturescape - Provider Source" group-title="United Teleports",United Teleports - Stingray Naturescape - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-Naturescape/master.m3u8
+#EXTINF:-1 tvg-id="stingray.naturescape.broadpeak.output" tvg-name="United Teleports - Stingray Naturescape - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Naturescape - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a3cf0406fb2b289b1/Viamedia/Stingray-Naturescape/master.m3u8
+#EXTINF:-1 tvg-id="stingray.naturescape.billable.url" tvg-name="United Teleports - Stingray Naturescape - Billable URL" group-title="United Teleports",United Teleports - Stingray Naturescape - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a3cf0406fb2b289b1/Viamedia/Stingray-Naturescape/master.m3u8
+#EXTINF:-1 tvg-id="stingray.stargze.provider.source" tvg-name="United Teleports - Stingray Stargze - Provider Source" group-title="United Teleports",United Teleports - Stingray Stargze - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Stingray-Stargze/master.m3u8
+#EXTINF:-1 tvg-id="stingray.stargze.broadpeak.output" tvg-name="United Teleports - Stingray Stargze - Broadpeak Output" group-title="United Teleports",United Teleports - Stingray Stargze - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ab3e7bbf165998c64/Viamedia/Stingray-Stargze/master.m3u8
+#EXTINF:-1 tvg-id="stingray.stargze.billable.url" tvg-name="United Teleports - Stingray Stargze - Billable URL" group-title="United Teleports",United Teleports - Stingray Stargze - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ab3e7bbf165998c64/Viamedia/Stingray-Stargze/master.m3u8
+#EXTINF:-1 tvg-id="teenvee.provider.source" tvg-name="United Teleports - TeenVee - Provider Source" group-title="United Teleports",United Teleports - TeenVee - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/TeenVee/master.m3u8
+#EXTINF:-1 tvg-id="teenvee.broadpeak.output" tvg-name="United Teleports - TeenVee - Broadpeak Output" group-title="United Teleports",United Teleports - TeenVee - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a28e990cd58b9c887/Viamedia/TeenVee/master.m3u8
+#EXTINF:-1 tvg-id="teenvee.billable.url" tvg-name="United Teleports - TeenVee - Billable URL" group-title="United Teleports",United Teleports - TeenVee - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a28e990cd58b9c887/Viamedia/TeenVee/master.m3u8
+#EXTINF:-1 tvg-id="the.beach.channel.provider.source" tvg-name="United Teleports - The Beach Channel - Provider Source" group-title="United Teleports",United Teleports - The Beach Channel - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/TheBeachChannel/master.m3u8
+#EXTINF:-1 tvg-id="the.beach.channel.broadpeak.output" tvg-name="United Teleports - The Beach Channel - Broadpeak Output" group-title="United Teleports",United Teleports - The Beach Channel - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a07d224bbed769c3a/Viamedia/TheBeachChannel/master.m3u8
+#EXTINF:-1 tvg-id="the.beach.channel.billable.url" tvg-name="United Teleports - The Beach Channel - Billable URL" group-title="United Teleports",United Teleports - The Beach Channel - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a07d224bbed769c3a/Viamedia/TheBeachChannel/master.m3u8
+#EXTINF:-1 tvg-id="tyc.sports.provider.source" tvg-name="United Teleports - TYC Sports - Provider Source" group-title="United Teleports",United Teleports - TYC Sports - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/TYCSports/master.m3u8
+#EXTINF:-1 tvg-id="tyc.sports.broadpeak.output" tvg-name="United Teleports - TYC Sports - Broadpeak Output" group-title="United Teleports",United Teleports - TYC Sports - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a53b44a1c68e1d1ea/Viamedia/TYCSports/master.m3u8
+#EXTINF:-1 tvg-id="tyc.sports.billable.url" tvg-name="United Teleports - TYC Sports - Billable URL" group-title="United Teleports",United Teleports - TYC Sports - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a53b44a1c68e1d1ea/Viamedia/TYCSports/master.m3u8
+#EXTINF:-1 tvg-id="weather.nation.provider.source" tvg-name="United Teleports - Weather Nation - Provider Source" group-title="United Teleports",United Teleports - Weather Nation - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/WeatherNation/master.m3u8
+#EXTINF:-1 tvg-id="weather.nation.broadpeak.output" tvg-name="United Teleports - Weather Nation - Broadpeak Output" group-title="United Teleports",United Teleports - Weather Nation - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a6b14448b840a0ac7/Viamedia/WeatherNation/master.m3u8
+#EXTINF:-1 tvg-id="weather.nation.billable.url" tvg-name="United Teleports - Weather Nation - Billable URL" group-title="United Teleports",United Teleports - Weather Nation - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a6b14448b840a0ac7/Viamedia/WeatherNation/master.m3u8
+#EXTINF:-1 tvg-id="zenlife.by.stingray.provider.source" tvg-name="United Teleports - ZenLIFE by Stingray - Provider Source" group-title="United Teleports",United Teleports - ZenLIFE by Stingray - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/ZenLIFEbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="zenlife.by.stingray.broadpeak.output" tvg-name="United Teleports - ZenLIFE by Stingray - Broadpeak Output" group-title="United Teleports",United Teleports - ZenLIFE by Stingray - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ad234add80bae8014/Viamedia/ZenLIFEbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="zenlife.by.stingray.billable.url" tvg-name="United Teleports - ZenLIFE by Stingray - Billable URL" group-title="United Teleports",United Teleports - ZenLIFE by Stingray - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ad234add80bae8014/Viamedia/ZenLIFEbyStingray/master.m3u8
+#EXTINF:-1 tvg-id="bang.bang.tv.provider.source" tvg-name="United Teleports - Bang Bang TV - Provider Source" group-title="United Teleports",United Teleports - Bang Bang TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BangBangTV/master.m3u8
+#EXTINF:-1 tvg-id="bang.bang.tv.broadpeak.output" tvg-name="United Teleports - Bang Bang TV - Broadpeak Output" group-title="United Teleports",United Teleports - Bang Bang TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ac4f80677522dafa9/Viamedia/BangBangTV/master.m3u8
+#EXTINF:-1 tvg-id="bang.bang.tv.billable.url" tvg-name="United Teleports - Bang Bang TV - Billable URL" group-title="United Teleports",United Teleports - Bang Bang TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ac4f80677522dafa9/Viamedia/BangBangTV/master.m3u8
+#EXTINF:-1 tvg-id="best.action.tv.provider.source" tvg-name="United Teleports - Best Action TV - Provider Source" group-title="United Teleports",United Teleports - Best Action TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BestActionTV/master.m3u8
+#EXTINF:-1 tvg-id="best.action.tv.broadpeak.output" tvg-name="United Teleports - Best Action TV - Broadpeak Output" group-title="United Teleports",United Teleports - Best Action TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ab70378c2f3be4167/Viamedia/BestActionTV/master.m3u8
+#EXTINF:-1 tvg-id="best.action.tv.billable.url" tvg-name="United Teleports - Best Action TV - Billable URL" group-title="United Teleports",United Teleports - Best Action TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ab70378c2f3be4167/Viamedia/BestActionTV/master.m3u8
+#EXTINF:-1 tvg-id="best.drama.tv.provider.source" tvg-name="United Teleports - Best Drama TV - Provider Source" group-title="United Teleports",United Teleports - Best Drama TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BestDramaTV/master.m3u8
+#EXTINF:-1 tvg-id="best.drama.tv.broadpeak.output" tvg-name="United Teleports - Best Drama TV - Broadpeak Output" group-title="United Teleports",United Teleports - Best Drama TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562addc78f44e2cd4513/Viamedia/BestDramaTV/master.m3u8
+#EXTINF:-1 tvg-id="best.drama.tv.billable.url" tvg-name="United Teleports - Best Drama TV - Billable URL" group-title="United Teleports",United Teleports - Best Drama TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562addc78f44e2cd4513/Viamedia/BestDramaTV/master.m3u8
+#EXTINF:-1 tvg-id="best.thriller.tv.provider.source" tvg-name="United Teleports - Best Thriller TV - Provider Source" group-title="United Teleports",United Teleports - Best Thriller TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/BestThrillerTV/master.m3u8
+#EXTINF:-1 tvg-id="best.thriller.tv.broadpeak.output" tvg-name="United Teleports - Best Thriller TV - Broadpeak Output" group-title="United Teleports",United Teleports - Best Thriller TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a9dcafc6f21e7c62b/Viamedia/BestThrillerTV/master.m3u8
+#EXTINF:-1 tvg-id="best.thriller.tv.billable.url" tvg-name="United Teleports - Best Thriller TV - Billable URL" group-title="United Teleports",United Teleports - Best Thriller TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a9dcafc6f21e7c62b/Viamedia/BestThrillerTV/master.m3u8
+#EXTINF:-1 tvg-id="cigar.tv.provider.source" tvg-name="United Teleports - Cigar TV - Provider Source" group-title="United Teleports",United Teleports - Cigar TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/CigarTV/master.m3u8
+#EXTINF:-1 tvg-id="cigar.tv.broadpeak.output" tvg-name="United Teleports - Cigar TV - Broadpeak Output" group-title="United Teleports",United Teleports - Cigar TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a801d1fa7d3f6fce1/Viamedia/CigarTV/master.m3u8
+#EXTINF:-1 tvg-id="cigar.tv.billable.url" tvg-name="United Teleports - Cigar TV - Billable URL" group-title="United Teleports",United Teleports - Cigar TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a801d1fa7d3f6fce1/Viamedia/CigarTV/master.m3u8
+#EXTINF:-1 tvg-id="cinemas.provider.source" tvg-name="United Teleports - Cinemas - Provider Source" group-title="United Teleports",United Teleports - Cinemas - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Cinemas/master.m3u8
+#EXTINF:-1 tvg-id="cinemas.broadpeak.output" tvg-name="United Teleports - Cinemas - Broadpeak Output" group-title="United Teleports",United Teleports - Cinemas - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a96caf22d186e800f/Viamedia/Cinemas/master.m3u8
+#EXTINF:-1 tvg-id="cinemas.billable.url" tvg-name="United Teleports - Cinemas - Billable URL" group-title="United Teleports",United Teleports - Cinemas - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a96caf22d186e800f/Viamedia/Cinemas/master.m3u8
+#EXTINF:-1 tvg-id="cowboy.movie.channel.provider.source" tvg-name="United Teleports - Cowboy Movie Channel - Provider Source" group-title="United Teleports",United Teleports - Cowboy Movie Channel - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/CowboyMovieChannel/master.m3u8
+#EXTINF:-1 tvg-id="cowboy.movie.channel.broadpeak.output" tvg-name="United Teleports - Cowboy Movie Channel - Broadpeak Output" group-title="United Teleports",United Teleports - Cowboy Movie Channel - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aead0eeb39f96c665/Viamedia/CowboyMovieChannel/master.m3u8
+#EXTINF:-1 tvg-id="cowboy.movie.channel.billable.url" tvg-name="United Teleports - Cowboy Movie Channel - Billable URL" group-title="United Teleports",United Teleports - Cowboy Movie Channel - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aead0eeb39f96c665/Viamedia/CowboyMovieChannel/master.m3u8
+#EXTINF:-1 tvg-id="hoop.tv.provider.source" tvg-name="United Teleports - Hoop TV - Provider Source" group-title="United Teleports",United Teleports - Hoop TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HoopTV/master.m3u8
+#EXTINF:-1 tvg-id="hoop.tv.broadpeak.output" tvg-name="United Teleports - Hoop TV - Broadpeak Output" group-title="United Teleports",United Teleports - Hoop TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a44f01e2f98a3b69a/Viamedia/HoopTV/master.m3u8
+#EXTINF:-1 tvg-id="hoop.tv.billable.url" tvg-name="United Teleports - Hoop TV - Billable URL" group-title="United Teleports",United Teleports - Hoop TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a44f01e2f98a3b69a/Viamedia/HoopTV/master.m3u8
+#EXTINF:-1 tvg-id="hunt.fish.tv.provider.source" tvg-name="United Teleports - Hunt Fish TV - Provider Source" group-title="United Teleports",United Teleports - Hunt Fish TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/HuntFishTV/master.m3u8
+#EXTINF:-1 tvg-id="hunt.fish.tv.broadpeak.output" tvg-name="United Teleports - Hunt Fish TV - Broadpeak Output" group-title="United Teleports",United Teleports - Hunt Fish TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a43b4c8d33adc9229/Viamedia/HuntFishTV/master.m3u8
+#EXTINF:-1 tvg-id="hunt.fish.tv.billable.url" tvg-name="United Teleports - Hunt Fish TV - Billable URL" group-title="United Teleports",United Teleports - Hunt Fish TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a43b4c8d33adc9229/Viamedia/HuntFishTV/master.m3u8
+#EXTINF:-1 tvg-id="kozoom.tv.provider.source" tvg-name="United Teleports - Kozoom TV - Provider Source" group-title="United Teleports",United Teleports - Kozoom TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/KozoomTV/master.m3u8
+#EXTINF:-1 tvg-id="kozoom.tv.broadpeak.output" tvg-name="United Teleports - Kozoom TV - Broadpeak Output" group-title="United Teleports",United Teleports - Kozoom TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562acf88d0a82b1131b0/Viamedia/KozoomTV/master.m3u8
+#EXTINF:-1 tvg-id="kozoom.tv.billable.url" tvg-name="United Teleports - Kozoom TV - Billable URL" group-title="United Teleports",United Teleports - Kozoom TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562acf88d0a82b1131b0/Viamedia/KozoomTV/master.m3u8
+#EXTINF:-1 tvg-id="mi.raza.canal.provider.source" tvg-name="United Teleports - Mi Raza Canal - Provider Source" group-title="United Teleports",United Teleports - Mi Raza Canal - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/MiRazaCanal/master.m3u8
+#EXTINF:-1 tvg-id="mi.raza.canal.broadpeak.output" tvg-name="United Teleports - Mi Raza Canal - Broadpeak Output" group-title="United Teleports",United Teleports - Mi Raza Canal - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a4840a3b7103e3403/Viamedia/MiRazaCanal/master.m3u8
+#EXTINF:-1 tvg-id="mi.raza.canal.billable.url" tvg-name="United Teleports - Mi Raza Canal - Billable URL" group-title="United Teleports",United Teleports - Mi Raza Canal - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a4840a3b7103e3403/Viamedia/MiRazaCanal/master.m3u8
+#EXTINF:-1 tvg-id="nautical.channel.provider.source" tvg-name="United Teleports - Nautical Channel - Provider Source" group-title="United Teleports",United Teleports - Nautical Channel - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/NauticalChannel/master.m3u8
+#EXTINF:-1 tvg-id="nautical.channel.broadpeak.output" tvg-name="United Teleports - Nautical Channel - Broadpeak Output" group-title="United Teleports",United Teleports - Nautical Channel - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562aa57e84261f4183e1/Viamedia/NauticalChannel/master.m3u8
+#EXTINF:-1 tvg-id="nautical.channel.billable.url" tvg-name="United Teleports - Nautical Channel - Billable URL" group-title="United Teleports",United Teleports - Nautical Channel - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562aa57e84261f4183e1/Viamedia/NauticalChannel/master.m3u8
+#EXTINF:-1 tvg-id="nyx.starlight.provider.source" tvg-name="United Teleports - NYX Starlight - Provider Source" group-title="United Teleports",United Teleports - NYX Starlight - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/NYXStarlight/master.m3u8
+#EXTINF:-1 tvg-id="nyx.starlight.broadpeak.output" tvg-name="United Teleports - NYX Starlight - Broadpeak Output" group-title="United Teleports",United Teleports - NYX Starlight - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562acd213645e6f4f251/Viamedia/NYXStarlight/master.m3u8
+#EXTINF:-1 tvg-id="nyx.starlight.billable.url" tvg-name="United Teleports - NYX Starlight - Billable URL" group-title="United Teleports",United Teleports - NYX Starlight - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562acd213645e6f4f251/Viamedia/NYXStarlight/master.m3u8
+#EXTINF:-1 tvg-id="scifi.world.provider.source" tvg-name="United Teleports - SciFi World - Provider Source" group-title="United Teleports",United Teleports - SciFi World - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/SciFiWorld/master.m3u8
+#EXTINF:-1 tvg-id="scifi.world.broadpeak.output" tvg-name="United Teleports - SciFi World - Broadpeak Output" group-title="United Teleports",United Teleports - SciFi World - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a78bca0c591a18aa4/Viamedia/SciFiWorld/master.m3u8
+#EXTINF:-1 tvg-id="scifi.world.billable.url" tvg-name="United Teleports - SciFi World - Billable URL" group-title="United Teleports",United Teleports - SciFi World - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a78bca0c591a18aa4/Viamedia/SciFiWorld/master.m3u8
+#EXTINF:-1 tvg-id="unchained.tv.provider.source" tvg-name="United Teleports - Unchained TV - Provider Source" group-title="United Teleports",United Teleports - Unchained TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/UnchainedTV/master.m3u8
+#EXTINF:-1 tvg-id="unchained.tv.broadpeak.output" tvg-name="United Teleports - Unchained TV - Broadpeak Output" group-title="United Teleports",United Teleports - Unchained TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a1664fa93a87df4f5/Viamedia/UnchainedTV/master.m3u8
+#EXTINF:-1 tvg-id="unchained.tv.billable.url" tvg-name="United Teleports - Unchained TV - Billable URL" group-title="United Teleports",United Teleports - Unchained TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a1664fa93a87df4f5/Viamedia/UnchainedTV/master.m3u8
+#EXTINF:-1 tvg-id="jewel.school.provider.source" tvg-name="United Teleports - Jewel School - Provider Source" group-title="United Teleports",United Teleports - Jewel School - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/JewelSchool/master.m3u8
+#EXTINF:-1 tvg-id="jewel.school.broadpeak.output" tvg-name="United Teleports - Jewel School - Broadpeak Output" group-title="United Teleports",United Teleports - Jewel School - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a52e71f1b41b5047e/Viamedia/JewelSchool/master.m3u8
+#EXTINF:-1 tvg-id="jewel.school.billable.url" tvg-name="United Teleports - Jewel School - Billable URL" group-title="United Teleports",United Teleports - Jewel School - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a52e71f1b41b5047e/Viamedia/JewelSchool/master.m3u8
+#EXTINF:-1 tvg-id="unbeaten.provider.source" tvg-name="United Teleports - Unbeaten - Provider Source" group-title="United Teleports",United Teleports - Unbeaten - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/Unbeaten/master.m3u8
+#EXTINF:-1 tvg-id="unbeaten.broadpeak.output" tvg-name="United Teleports - Unbeaten - Broadpeak Output" group-title="United Teleports",United Teleports - Unbeaten - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ad2a1ba91187c7e62/Viamedia/Unbeaten/master.m3u8
+#EXTINF:-1 tvg-id="unbeaten.billable.url" tvg-name="United Teleports - Unbeaten - Billable URL" group-title="United Teleports",United Teleports - Unbeaten - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ad2a1ba91187c7e62/Viamedia/Unbeaten/master.m3u8
+#EXTINF:-1 tvg-id="h20tv.provider.source" tvg-name="United Teleports - TEST - H20TV - Provider Source" group-title="United Teleports - TEST",United Teleports - TEST - H20TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/H20TV/master.m3u8
+#EXTINF:-1 tvg-id="h20tv.broadpeak.output" tvg-name="United Teleports - TEST - H20TV - Broadpeak Output" group-title="United Teleports - TEST",United Teleports - TEST - H20TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a881ca4221f3bf9f1/Viamedia/H20TV/master.m3u8
+#EXTINF:-1 tvg-id="h20tv.billable.url" tvg-name="United Teleports - TEST - H20TV - Billable URL" group-title="United Teleports - TEST",United Teleports - TEST - H20TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a881ca4221f3bf9f1/Viamedia/H20TV/master.m3u8
+#EXTINF:-1 tvg-id="united.teleports.test.provider.source" tvg-name="United Teleports - TEST - United Teleports - TEST - Provider Source" group-title="United Teleports - TEST",United Teleports - TEST - United Teleports - TEST - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/MMATV/master.m3u8
+#EXTINF:-1 tvg-id="united.teleports.test.broadpeak.output" tvg-name="United Teleports - TEST - United Teleports - TEST - Broadpeak Output" group-title="United Teleports - TEST",United Teleports - TEST - United Teleports - TEST - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562a95cee95cac2fb06e/Viamedia/MMATV/master.m3u8
+#EXTINF:-1 tvg-id="united.teleports.test.billable.url" tvg-name="United Teleports - TEST - United Teleports - TEST - Billable URL" group-title="United Teleports - TEST",United Teleports - TEST - United Teleports - TEST - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562a95cee95cac2fb06e/Viamedia/MMATV/master.m3u8
+#EXTINF:-1 tvg-id="my.jam.music.network.provider.source" tvg-name="United Teleports - My Jam Music Network - Provider Source" group-title="United Teleports",United Teleports - My Jam Music Network - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/MYJAMMUSIC/master.m3u8
+#EXTINF:-1 tvg-id="my.jam.music.network.broadpeak.output" tvg-name="United Teleports - My Jam Music Network - Broadpeak Output" group-title="United Teleports",United Teleports - My Jam Music Network - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ac620e707d9f4fb31/Viamedia/MYJAMMUSIC/master.m3u8
+#EXTINF:-1 tvg-id="my.jam.music.network.billable.url" tvg-name="United Teleports - My Jam Music Network - Billable URL" group-title="United Teleports",United Teleports - My Jam Music Network - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ac620e707d9f4fb31/Viamedia/MYJAMMUSIC/master.m3u8
+#EXTINF:-1 tvg-id="fite.tv.provider.source" tvg-name="United Teleports - FITE TV - Provider Source" group-title="United Teleports",United Teleports - FITE TV - Provider Source
+https://hls3.unitedteleports.tv/Viamedia/FITETV/master.m3u8
+#EXTINF:-1 tvg-id="fite.tv.broadpeak.output" tvg-name="United Teleports - FITE TV - Broadpeak Output" group-title="United Teleports",United Teleports - FITE TV - Broadpeak Output
+https://stream.broadpeak.io/d8c24ca8f23c562ad7ef770ab185dcb2/Viamedia/FITETV/master.m3u8
+#EXTINF:-1 tvg-id="fite.tv.billable.url" tvg-name="United Teleports - FITE TV - Billable URL" group-title="United Teleports",United Teleports - FITE TV - Billable URL
+https://362a33c2d8c24ca8f23c562a51f1eb9f29dd131b.cdn.broadpeak.io/d8c24ca8f23c562ad7ef770ab185dcb2/Viamedia/FITETV/master.m3u8
+#EXTINF:-1 tvg-id="nbc.5.test.url" tvg-name="Hearst - NBC 5 - Test URL" group-title="Hearst",Hearst - NBC 5 - Test URL
+http://cinlab.cdn.cbtops.net/variant/v1/wlwthd/VMX4/rolling-buffer/wlwthd/wlwthd/transmux/index.m3u8?did=guid7&meta=123&debug=true
+#EXTINF:-1 tvg-id="fox.news.test.url" tvg-name="Selco - Fox News - Test URL" group-title="Selco",Selco - Fox News - Test URL
+https://oh-1-shld.cnicdn.com/variant/v1/cni-shr/c1eds/FOX_News/hls/FOX_News.m3u8?networkid=41&zoneid=350
+#EXTINF:-1 tvg-id="fs1.test.url" tvg-name="Broadstar - FS1 - Test URL" group-title="Broadstar",Broadstar - FS1 - Test URL
+https://stream.broadpeak.io/d8c24ca8f23c562a038bb1780ae6cd35/bpk-tv/FS1HD/bpk_clear/index.m3u8
+#EXTINF:-1 tvg-id="feva.tv.provider.source" tvg-name="FEVA - FEVA TV - Provider Source" group-title="FEVA",FEVA - FEVA TV - Provider Source
+https://dbwgoo4mfklrp.cloudfront.net/scheduler/scheduleMaster/416.m3u8
+#EXTINF:-1 tvg-id="feva.tv.test.url" tvg-name="FEVA - FEVA TV - Test URL" group-title="FEVA",FEVA - FEVA TV - Test URL
+https://stream.broadpeak.io/scheduler/scheduleMaster/416.m3u8?bpkio_sessionid=10d1b246a81-5c959601-2032-4c23-bc43-55c80d160eb2&bpkio_serviceid=d8c24ca8f23c562a0ad99978314b57c6&category=all
+#EXTINF:-1 tvg-id="feva.music.test.url" tvg-name="FEVA - FEVA Music - Test URL" group-title="FEVA",FEVA - FEVA Music - Test URL
+https://stream.broadpeak.io/d8c24ca8f23c562afbd40c55899e6209/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Website-MuxIP-FEVAMusic/417.m3u8
+#EXTINF:-1 tvg-id="animal.planet.test.url" tvg-name="ATEME - Animal Planet - Test URL" group-title="ATEME",ATEME - Animal Planet - Test URL
+https://cdn.ssai1.55.prod.ateme.plus/composer/channels/b9ed448e-d7cc-4d14-9ac2-4527aab7f530/master-playlist.m3u8?live_url_prefix=https://oh-2-edge.cnicdn.com
+#EXTINF:-1 tvg-id="cnn.test.url" tvg-name="ATEME - CNN - Test URL" group-title="ATEME",ATEME - CNN - Test URL
+https://cdn.ssai1.55.prod.ateme.plus/composer/channels/f5219e89-7896-471d-9d4a-765256f8a556/master-playlist.m3u8?live_url_prefix=https://oh-2-edge.cnicdn.com
+#EXTINF:-1 tvg-id="now.spanish.provider.source" tvg-name="News of the World - NOW Spanish - Provider Source" group-title="News of the World",News of the World - NOW Spanish - Provider Source
+https://live.nowtelly.com/now_spanish/live/playlist.m3u8
+#EXTINF:-1 tvg-id="now.spanish.test.url" tvg-name="News of the World - NOW Spanish - Test URL" group-title="News of the World",News of the World - NOW Spanish - Test URL
+https://stream.broadpeak.io/d8c24ca8f23c562a5cb4e0529b478303/now_spanish/live/playlist.m3u8
+#EXTINF:-1 tvg-id="now.arabic.provider.source" tvg-name="News of the World - NOW Arabic - Provider Source" group-title="News of the World",News of the World - NOW Arabic - Provider Source
+https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+#EXTINF:-1 tvg-id="now.arabic.test.url" tvg-name="News of the World - NOW Arabic - Test URL" group-title="News of the World",News of the World - NOW Arabic - Test URL
+https://stream.broadpeak.io/d8c24ca8f23c562ac645fcfe13dca20b/now_arabic/live/playlist.m3u8
